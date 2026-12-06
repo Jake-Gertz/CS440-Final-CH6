@@ -29,7 +29,7 @@ We ran everything in WSL (Ubuntu) with Python 3.12 and an NVIDIA GPU.
 
 ## Running it
 
-Run these from the code folder, in order:
+Run these from inside the `Code` folder, in order:
 
 ```bash
 python make_balanced_dataset.py   # pick all 982 benign programs and 982 random malware
@@ -47,7 +47,7 @@ python compare_models.py          # tables, significance tests and figures used 
 
 Each run writes its scores to `results/<name>/` and its best weights to `models/<name>/`.
 
-## Files
+## Files (all in `Code/`)
 
 | File | What it does |
 |---|---|
